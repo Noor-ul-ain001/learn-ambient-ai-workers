@@ -23,7 +23,7 @@ This bootcamp makes Ledger Desk's worker ambient, on the platform you built in t
 
 ### 1. A platform you can build on
 
-**You're ready if** Ledger Desk runs on Cloudflare Workers with Better Auth sign-in with organizations and roles (owner, accountant, viewer), its books on Neon with forced row-level security, a passing cross-tenant suite, an MCP connector and MCP App that work in Claude and ChatGPT, and its WhatsApp channel: the Academy to step 30 or later (its steps 20, 21, 22 and 30), ideally to the capstone. On the Part II route, [Part I](https://github.com/panaversity/learn-mcp) to step 10 and your accounts payable desk stand in for it. If you made a Domain Switch Fork, your Ledger Desk fork is still the one this bootcamp builds on; your own venture comes in as a second fixture day in step 1.
+**You're ready if** Ledger Desk runs on Cloudflare Workers with Better Auth sign-in with organizations and roles (owner, accountant, viewer), its books on Neon with forced row-level security, a passing cross-tenant suite, an MCP connector and MCP App that work in Claude and ChatGPT, and its WhatsApp channel: the Academy to step 30 or later (its steps 20, 21, 22 and 30), ideally to the capstone. On the Part II route, [Part I](https://github.com/panaversity/learn-mcp) to step 10 and your accounts payable desk stand in for it. If you already made a Domain Switch Fork after Part I, your Ledger Desk fork is still the one this bootcamp builds on; your own company comes after Part III.
 
 **Test.** Open that fork, find its highest `step-NN-done` tag, and run that step's cross-tenant tests. You pass if they pass.
 

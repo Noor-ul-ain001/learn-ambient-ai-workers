@@ -153,7 +153,7 @@ That is why the classes follow the steps, not the book's chapters. The reading m
 
 **Ledger Desk** keeps the books for small shops and closes them every month. In this bootcamp its worker starts watching bills, deadlines and the bank balance on its own. Its reference customer is **Sunrise Bakery** in Lahore (owner Nadia Hussain, reviewing accountant Imran Qadir, supplier Metro Flour). On Wednesday 3 March 2027, two days before payroll and February's close, Metro Flour demands earlier payment of MF-2291 (84,000); the worker finds the conflict with the approved payment run, prepares options checked by code, survives a duplicate email at 08:01 and a restart at 08:15, and changes its advice when an oven repair (60,000) drains the account at 08:30. **Crescent Sweets** in Karachi is the second customer, whose look-alike data must never reach Sunrise Bakery's. [Ledger Desk's reference day](reference-day.md) has the day, the quiet days and the numbers. Each step opens with **🧾 Ledger Desk's ask**, the business reason for the step. Read it first.
 
-**Everything here is simulated:** Ledger Desk, its customers and their data are made up, and no real money moves. Founders may also try a step on their own venture's domain (the Domain Switch Fork), with the same rules.
+**Everything here is simulated:** Ledger Desk, its customers and their data are made up, and no real money moves. Your own company comes after Part III, with the Domain Switch Fork.
 
 **Multi-tenancy runs through everything.** Any way for one customer to reach another's data, drafts, memory or traces fails a step outright, on every provider.
 
@@ -355,7 +355,7 @@ Every step from 1 to 19 ends with twelve scenario questions, four options and on
 
 **AI-free challenge (20 minutes, every AI app closed):** With every AI app closed, read a printed option list and its diff: find every figure that isn't computed by code from a source, and every way an option could break the payroll rule.
 
-**At home:** Work items 4 to 7 (the new tables under row-level security, the `resume` suite at four kill points, the 08:00 and 08:15 cases, the Domain Switch Fork's first money decision); record the defence; tag `step-04-done` and push; the practice questions; the reading for class 4.
+**At home:** Work items 4 to 6 (the new tables under row-level security, the `resume` suite at four kill points, the 08:00 and 08:15 cases); record the defence; tag `step-04-done` and push; the practice questions; the reading for class 4.
 
 **What you need:** Claude Pro or higher (for Claude Code; or the Codex or OpenCode set-up you used in the Academy), with spending limits set on Cloudflare, Neon and your second model provider before the first live run
 
@@ -513,7 +513,7 @@ Every step from 1 to 19 ends with twelve scenario questions, four options and on
 
 **AI-free challenge (20 minutes, every AI app closed):** With every AI app closed, read a decision log for the day and mark every point where the worker should have stayed silent, withdrawn an option, or stopped and asked.
 
-**At home:** Work items 3 to 7 (memory, the token bill, the matched run, the venture day, the defence); tag `step-09-done` and push; the practice questions; the reading for class 9.
+**At home:** Work items 3 to 6 (memory, the token bill, the matched run, the defence); tag `step-09-done` and push; the practice questions; the reading for class 9.
 
 **What you need:** Claude Pro or higher (for Claude Code; or the Codex or OpenCode set-up you used in the Academy), with spending limits set on Cloudflare, Neon and your second model provider before the first live run; access to the reference product if you have it (otherwise record unavailable with the reason)
 
@@ -672,7 +672,7 @@ Every step from 1 to 19 ends with twelve scenario questions, four options and on
 
 **AI-free challenge (20 minutes, every AI app closed):** With every AI app closed, read an outbound log and a gateway log for a prohibited run and decide whether any byte reached the prohibited provider; then list what the checkpoint carried across the switch.
 
-**At home:** Work items 3 to 7 (policy and keys, the `switch` suite, the live runs within your budget, the venture day, the defence); tag `step-15-done` and push; the practice questions; the reading for class 14.
+**At home:** Work items 3 to 6 (policy and keys, the `switch` suite, the live runs within your budget, the defence); tag `step-15-done` and push; the practice questions; the reading for class 14.
 
 **What you need:** Claude Pro or higher (for Claude Code; or the Codex or OpenCode set-up you used in the Academy), with spending limits set on Cloudflare, Neon and your second model provider before the first live run
 

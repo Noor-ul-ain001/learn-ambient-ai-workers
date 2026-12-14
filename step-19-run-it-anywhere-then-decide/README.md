@@ -96,7 +96,7 @@ Yours: the pilot's success and stop rules (which measures, which thresholds, who
 2. The `portability` suite: export with no keys and void approvals, restore in the second account, the hosted and bring-your-own-key modes passing the same day.
 3. The three modes and `RUN-IT.md`; the classmate's reproduction.
 4. The drills, each with a short incident note: what broke, how you knew, what you changed, what you checked after.
-5. `RELEASE-REVIEW.md` (on a Domain Switch Fork, one review per venture), then `DOES-IT-PAY.md`, [the final report](../docs/does-it-pay.md): answer its eight questions from your records, double the model prices and rerun the margin, work out break-even, and end with the verdict the numbers support. "It doesn't pay yet", with evidence, passes. Record your defence.
+5. `RELEASE-REVIEW.md`, then `DOES-IT-PAY.md`, [the final report](../docs/does-it-pay.md): answer its eight questions from your records, double the model prices and rerun the margin, work out break-even, and end with the verdict the numbers support. "It doesn't pay yet", with evidence, passes. Record your defence.
 
 ### Evidence to commit
 

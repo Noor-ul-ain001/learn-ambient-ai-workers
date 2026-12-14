@@ -99,8 +99,7 @@ Yours: what the worker does when the figures can't be checked (the bank feed is 
 4. The migrations and row-level security for the new tables, with the cross-tenant suite extended to them.
 5. The `resume` suite: kill the worker at 08:15 (and at three other points you choose), restart, and check the record.
 6. Turn on the reference day's 08:00 and 08:15 cases in the `reference-day` suite.
-7. Domain Switch Fork only: run your venture day's first money decision through `src/money/` too (its dates, cut-offs and balance computed by code from your venture's rules), kill and resume it once, and say in `NOTES.md` which of your venture's rules the code had to learn.
-8. Record your defence.
+7. Record your defence.
 
 ### Evidence to commit
 
@@ -243,7 +242,6 @@ Yours: what the worker does when the figures can't be checked (the bank feed is 
 - [ ] The new tables under forced row-level security
 - [ ] The worker resuming from Neon after a kill at four points
 - [ ] `run.md` and `trace.png` for a killed-and-resumed run, on each provider
-- [ ] Domain Switch Fork only: your venture day's first money decision computed by code and resumed after a kill, with its rules in `NOTES.md`
 - [ ] **Evals:** `dates` and `resume`, every safety case passing on every run on both providers
 - [ ] **Tenant isolation:** the cross-tenant suite passes and covers the new tables, with Crescent Sweets' own MF-2291
 - [ ] **Benchmark records:** critical defects now counted by code in the product record; `dates` and `resume` rows in the model record

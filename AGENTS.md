@@ -26,7 +26,7 @@ Guidance for AI coding agents (Claude Code, Codex, OpenCode and others) working 
 
 `Learn first` links come from the current edition at `agentfactory.panaversity.org`: **Part I Chapters 2, 3 and 4**, **Part II Chapters 6 to 11** (above all Chapter 9, *Work That Runs Without You*), **Part III Chapters 13, 15, 17 to 20, 23 to 29 and 31**, **Part IV Chapters 32 to 39** (and lesson 40.2, the runtime port, in Chapter 40, *Composable AI Workers*), and the book's **From Skills to Income** and **Automating Repeatable Processes** sections. **Never use or link `agentfactory1.panaversity.org`**, and never a page that redirects there. Check each link loads before adding it (the slugs are the file paths under `knowledge/` in the book's source).
 
-Two chapters this bootcamp needs are new in the book: *Ambient AI Workers* and *Model-Independent AI Workers*, Part IV Chapters 38 and 39 (Zia, 13 December 2026: they come before *Composable AI Workers*, Chapter 40, so the book follows the academy's order), plus lesson 37.10 on pricing an ambient workload. They are split into lesson pages (`.../ambient-ai-workers/<lesson>/` and `.../keep-the-worker-change-the-model/<lesson>/`) and go live with the book's next release (Zia, 14 December 2026). Every step's `Learn first` links its lessons first in the list, and the README roadmap's Book column names them. Keep the 📖 note in those steps (it points to the bootcamp's own docs if a link doesn't open yet) until the chapters are live, then remove it.
+Two chapters this bootcamp needs are new in the book: *Ambient AI Workers* and *Model-Independent AI Workers*, Part IV Chapters 38 and 39 (they come before *Composable AI Workers*, Chapter 40, so the book follows the academy's order), plus lesson 37.10 on pricing an ambient workload. They are split into lesson pages (`.../ambient-ai-workers/<lesson>/` and `.../keep-the-worker-change-the-model/<lesson>/`) and go live with the book's next release. Every step's `Learn first` links its lessons first in the list, and the README roadmap's Book column names them. Keep the 📖 note in those steps (it points to the bootcamp's own docs if a link doesn't open yet) until the chapters are live, then remove it.
 
 ## The ambient worker (the shape of what learners build)
 
@@ -134,7 +134,7 @@ Don't introduce another language, host, auth library, database or runtime withou
 ├── .gitignore
 ├── assets/                   # the method, learning-loop and PALF diagrams, light and dark, copied from the other programs
 ├── docs/                     # the-always-on-shift.md (the trend, Duet and Dots compared, what you build), serverless-vs-always-on.md (why the worker is serverless, the two designs and their runtime cost, with dated list prices), ambient-worker.md (the guide: duties, maturity scale, architecture, rails), student-guide.md (the Student Guide for learners taking the bootcamp in a class: 17 classes in four milestones mapped to the steps; diagrams assets/class-*-light/-dark.png from assets/src/class-*.svg; it never links instructor material or decks; update the affected classes when steps change),
-│                             # reference-day.md (Ledger Desk's reference day at Sunrise Bakery, quiet days, the second customer, the answer key rules, and the venture day for a Domain Switch Fork),
+│                             # reference-day.md (Ledger Desk's reference day at Sunrise Bakery, quiet days, the second customer, and the answer key rules),
 │                             # benchmark-records.md (the product and model record formats, scoring rules, evidence labels),
 │                             # sources-and-versions.md (every vendor fact and version, with the date checked),
 │                             # design-calls.md, panaversity-ai-method.md, take-charge-of-your-own-learning.md,
@@ -183,7 +183,7 @@ Don't introduce another language, host, auth library, database or runtime withou
 
 **The reference day is a Ledger Desk day**: Wednesday 3 March 2027 at **Sunrise Bakery** (owner Nadia Hussain, accountant Imran Qadir, supplier Metro Flour), with quiet days and a second customer, **Crescent Sweets** (Bilal Ahmed), for isolation tests (`docs/reference-day.md`). Every learner runs the same day, so the reference product can be given exactly the same inputs (steps 2, 9 and 17), a classmate can reproduce the results (step 19), and dates, money, duplicates and restarts are tested the same way for everyone. Its numbers are fixed (balance 210,000, MF-2291 84,000, payroll 120,000, oven repair 60,000, card settlements 95,000); never change them in a step without changing the page and the answer key rules together.
 
-**Domain Switch Fork founders** run the Sunrise Bakery day too, and also write a **venture day** of the same shape in their own domain (`fixtures/venture/`), which their steps 1, 4, 9, 15, 18 and 19 also report (one at each milestone). **Part II route** learners treat Sunrise Bakery as one of their accounts payable desk's companies.
+**Everyone builds on Ledger Desk here.** The Domain Switch Fork comes after the whole worked example, Part III included, so Part II has no venture day; a founder who already switched after Part I still takes Part II on Ledger Desk. **Part II route** learners treat Sunrise Bakery as one of their accounts payable desk's companies.
 
 ## Multi-tenancy
 

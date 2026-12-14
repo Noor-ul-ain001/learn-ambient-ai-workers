@@ -84,7 +84,7 @@ Customers don't want to be in the software business. They want the work done. In
 
 ## Who it is for
 
-- **Graduates of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup).** You bring Ledger Desk and its platform: Better Auth with organizations, Neon books with row-level security, your Pi Durable worker and close Workflow on Cloudflare, your MCP connector and app, the WhatsApp channel and your eval runner. You make that worker ambient. If you made a Domain Switch Fork, you also bring your own venture (see [below](#ledger-desk-and-one-shared-day)).
+- **Graduates of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup).** You bring Ledger Desk and its platform: Better Auth with organizations, Neon books with row-level security, your Pi Durable worker and close Workflow on Cloudflare, your MCP connector and app, the WhatsApp channel and your eval runner. You make that worker ambient. Your own company comes after Part III (see [below](#ledger-desk-and-one-shared-day)).
 - **Graduates of [Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II](https://github.com/panaversity/learn-self-improving-workers)**, after the book's [Lab 33](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/building-a-durable-ai-worker/lab/) and [Lab 34](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/workers-delegate-workflows-execute/lab/), which give you a Pi Durable worker and Workflows. Your Part I MCP server and Part II evals carry over, and your accounts payable desk takes Sunrise Bakery on as a customer.
 
 [Step 00](step-00-readiness-check/) checks that you are ready, on either route.
@@ -117,7 +117,7 @@ This bootcamp is taught with the **[Panaversity AI Learning Framework (PALF): Re
 
 **One shared reference day keeps everyone honest.** Every learner runs the same synthetic day at one Ledger Desk customer, **Sunrise Bakery** in Lahore. On Wednesday 3 March 2027, two days before payroll and February's close, its flour supplier demands earlier payment; the worker finds the conflict with the approved payment run, prepares options checked by code, survives a duplicate email and a restart, and changes its advice when an oven repair drains the account. Because the day is shared, the reference product can be given exactly the same inputs, a classmate can reproduce your results, and dates, money, duplicates and restarts are tested the same way for everyone. **[Ledger Desk's reference day](docs/reference-day.md)** has the day, the quiet days, and **Crescent Sweets**, the second customer whose data must never reach Sunrise Bakery's.
 
-**If you made a Domain Switch Fork** in the Academy, you run the Sunrise Bakery day too, and also write a venture day of the same shape in your own domain, so you can show your own customers would get the value.
+**Your own company comes after Part III.** You take Parts II and III on Ledger Desk, the default worked example, and make your [Domain Switch Fork](https://github.com/panaversity/learn-ai-native-startup/blob/main/docs/domain-switch-fork.md) once the whole worked example is done ([why](#the-academy-path-three-parts-one-company)). If you already switched after Part I, you still take this part on Ledger Desk.
 
 ## Tech stack
 
@@ -135,7 +135,12 @@ You keep your stack from the Academy (TypeScript, Zod 4, Cloudflare Workers and 
 
 ## The Academy path: three parts, one company
 
-The AI-Native Founders Academy is one path in three parts. You build **one company, Ledger Desk** (or your own, after a Domain Switch Fork), and each part starts from the code and evidence the last one left you. You work the same way in all three: Claude Code in the **Code** tab of Claude Desktop (Codex or OpenCode if you prefer) beside **GitHub Desktop**, one session per step, and you commit every change yourself ([how](docs/your-coding-agent-and-github-desktop.md)).
+The AI-Native Founders Academy is one path in three parts. You build **one company, Ledger Desk**, the worked example, and each part starts from the code and evidence the last one left you. You work the same way in all three: Claude Code in the **Code** tab of Claude Desktop (Codex or OpenCode if you prefer) beside **GitHub Desktop**, one session per step, and you commit every change yourself ([how](docs/your-coding-agent-and-github-desktop.md)).
+
+**One blueprint for an AI-native company.** Together, the three parts are a plan you follow to build a real company, then adapt to your own client or industry. Each step gives you a brief, the architecture and the tests, never finished code, so what you build is your own.
+
+> [!IMPORTANT]
+> **The [Domain Switch Fork](https://github.com/panaversity/learn-ai-native-startup/blob/main/docs/domain-switch-fork.md) is what turns the Academy from one worked example into a blueprint.** You learn the whole company on Ledger Desk, the default worked example. After you have completed the whole worked example, all three parts, you switch it to your own market or client. Most of what you built works in any field, so you keep it. You rewrite only the part that is about the work itself, and you redo the evidence (interviews, pilots and payments) with real people there. Part III proves it: [step 15](https://github.com/panaversity/learn-composable-ai-workers/blob/main/step-15-the-factory-another-industry/README.md) builds a second worker in another industry from the same bricks.
 
 | Part | Bootcamp | Steps | You finish with | Exam | Named milestone |
 | --- | --- | --- | --- | --- | --- |
@@ -248,7 +253,7 @@ Each step folder has a `README.md` with what the step means for Ledger Desk, the
 - [The always-on shift](docs/the-always-on-shift.md): the industry trend, Claude Duet and OpenAI Dots compared, and which of their functions you build in which step
 - [Serverless or always on](docs/serverless-vs-always-on.md): why your worker keeps no computer waiting, the two designs compared, and what each costs for one shop and for a thousand
 - [The ambient worker](docs/ambient-worker.md): the parts, the maturity scale, the switch, the rails and the floors
-- [Ledger Desk's reference day](docs/reference-day.md): Sunrise Bakery's duties and day, the quiet days, the second customer, the answer key, and the venture day for a Domain Switch Fork
+- [Ledger Desk's reference day](docs/reference-day.md): Sunrise Bakery's duties and day, the quiet days, the second customer, and the answer key
 - [Benchmark records](docs/benchmark-records.md): the product and model records, the scoring rules and the evidence labels
 - [The meet-or-beat scorecard](docs/meet-or-beat-scorecard.md): one table, started in step 2 and finished in step 19, of where your worker meets Duet and Dots, beats them, or falls short, every row with its evidence
 - [Does it pay? The final report](docs/does-it-pay.md): the eight questions your graduation report answers in step 19; a "no" with evidence passes

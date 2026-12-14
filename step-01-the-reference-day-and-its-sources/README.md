@@ -58,7 +58,6 @@ An ambient worker is judged by what it does when nobody is watching. If "done" i
 - `sources/`: the sandbox Worker `ambient-step-01-sources`, serving `mail_search`, `bank_transactions`, `calendar_list` and `documents_read` as read-only MCP tools, each scoped to the caller's tenant and the simulated clock
 - Your Ledger Desk worker, copied in as `ambient-step-01-worker`, its model calls moved behind `src/models/` (one provider for now), connected to the sources and answering with source links, with a budget on every run
 - `ARCHITECTURE.md` and `scripts/check-architecture.sh`: the five parts and the first boundary rule (nothing outside `src/models/` talks to a model)
-- If you made a Domain Switch Fork: `fixtures/venture/v1/`, a venture day of the same shape in your own domain, with its quiet days, its look-alike second customer and its frozen key ([how](../docs/reference-day.md#if-you-switched-domain))
 - The `reference-day` eval suite: level-0 cases that run now, and the day's later cases written but marked pending until the step that builds them
 
 ## Key concepts
@@ -261,7 +260,6 @@ Yours: which of Nadia's four standing duties the first release takes on ("watch 
 ## Submission checklist
 
 - [ ] `fixtures/reference-day/v1/`, `quiet-days/v1/` and `crescent-sweets/v1/`, with timelines and exported forms
-- [ ] Domain Switch Fork only: your venture day in `fixtures/venture/v1/`, with its key
 - [ ] An answer key for every scenario, with must-not-happen items, frozen and tagged `step-01-key` before any run
 - [ ] The money check in your own words in `NOTES.md`
 - [ ] `OUTCOME.md`, signed by you and a classmate-buyer

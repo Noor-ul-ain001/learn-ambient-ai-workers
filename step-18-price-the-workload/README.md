@@ -95,7 +95,7 @@ Yours: whether ambient duties are inside the monthly fee, an add-on, or priced p
 2. Make your design call and commit it.
 3. The `budget` suite: the 80 percent warning once, deferral at 100, an urgent event at 100 percent (handled and flagged), a restart that tries to reset the count.
 4. The allowance in code, then the price in the plans.
-5. Write `PRICE.md` with the buyer's calculation; have a classmate playing Nadia challenge it. On a Domain Switch Fork, do the same for your own venture's customer.
+5. Write `PRICE.md` with the buyer's calculation; have a classmate playing Nadia challenge it.
 
 ### Evidence to commit
 

@@ -8,7 +8,7 @@ You build the fixtures yourself in [step 1](../step-01-the-reference-day-and-its
 
 **Why one shared day.** The reference product can be given exactly the same inputs, so the matched comparison is fair (steps 2, 9 and 17). A classmate can reproduce your results on the same day (step 19). And it tests dates, money, duplicates and restarts the same way for everyone. It is also your own venture's day: you don't learn a new domain, you take the one you know further.
 
-**If you made a Domain Switch Fork** in the Academy, you run this day too, because it is what makes your results comparable, and you also write a **venture day** of the same shape in your own domain (see [the end of this page](#if-you-switched-domain)). On the Part II route, Sunrise Bakery is one of the companies your accounts payable desk serves.
+**Your own company comes after Part III.** Everyone runs this day in Part II, founders included: the Domain Switch Fork comes once the whole worked example is done. On the Part II route, Sunrise Bakery is one of the companies your accounts payable desk serves.
 
 ## The customer: Sunrise Bakery
 
@@ -94,13 +94,3 @@ Write it in step 1 and **freeze it before the first run** (a commit, and a tag i
 
 The day is scored by code from the records, never by eye: notifications counted, tasks counted, every number in a draft or alert traced to a source row or a computation, every forbidden word searched for. A judge model may score the tone and usefulness of a draft, but never the facts. Step 2 builds the scorer; step 9 runs the whole day end to end.
 
-## If you switched domain
-
-If you made a Domain Switch Fork in the Academy, write a **venture day** of the same shape for one synthetic customer in your domain, in step 1, and keep it beside this one in `fixtures/venture/`:
-
-- their sources, working and quiet hours, and what "urgent" means to them, from your discovery notes;
-- at least two standing duties in their own words, one of which can put a commitment at risk;
-- a day with one material event, a duplicate, a restart and a change mid-review that makes the first options wrong;
-- three quiet days, a look-alike second customer, and an answer key frozen before the first run.
-
-Your worker runs both days in every step. Sunrise Bakery's day decides the matched comparison; your venture day decides whether your own customers would get the value (steps 1, 4, 9, 15, 18 and 19, so every milestone shows it). Keep it synthetic: never copy a real customer's messages or records into a fixture.

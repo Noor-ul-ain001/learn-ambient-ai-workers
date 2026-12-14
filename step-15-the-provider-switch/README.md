@@ -99,8 +99,7 @@ Yours: exactly what the checkpoint carries to the next provider (the revision, t
 3. Provider policy and key references; the rotation and revocation drills.
 4. The `switch` suite: A to B at the checkpoint for every pair you can run, and the prohibited run with the zero-bytes check.
 5. Run the switch live once in each direction and the prohibited run once, within a budget you approve.
-6. Domain Switch Fork only: run the switch on your venture day too, with one of your venture's customers prohibiting a provider, and say in `NOTES.md` what your own customers' data terms would require.
-7. Record your defence.
+6. Record your defence.
 
 ### Evidence to commit
 
@@ -242,7 +241,6 @@ the policy and key code, the `keys` and `switch` suites and reports, the outboun
 - [ ] The prohibited run, with zero bytes to B shown from two logs
 - [ ] Failed provider combinations published in the model record
 - [ ] `run.md` and `trace.png` for the switch
-- [ ] Domain Switch Fork only: the switch and a prohibited run on your venture day, with zero bytes shown
 - [ ] **Evals:** `keys` and `switch`, every case passing on every run
 - [ ] **Tenant isolation:** the cross-tenant suite passes, including Crescent Sweets' own key never used for Sunrise Bakery
 - [ ] **Benchmark records:** switch results for every pair in the model record, failed ones included

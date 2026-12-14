@@ -96,8 +96,7 @@ Yours: which kinds of correction the worker may keep (about suppliers? about tim
 3. The `memory` suite, then `src/memory/`, with the replay of earlier cases before a correction is used.
 4. The day's token bill, reconciled with AI Gateway.
 5. The matched run with the reference product, recorded with its permissions and evidence label.
-6. Domain Switch Fork only: replay your venture day end to end too, and say in `NOTES.md` what it shows about your own customers.
-7. Record your defence.
+6. Record your defence.
 
 ### Evidence to commit
 

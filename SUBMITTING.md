@@ -56,7 +56,7 @@ When a step is finished and its evidence committed, tag it in GitHub Desktop: in
 
 - Local values in `.env` and `.dev.vars`; deployed values in Worker secrets (`cf workers secrets update`, run by you in your own terminal), Cloudflare's Secrets Store or AI Gateway. The `.gitignore` keeps them out of git. Commit `.env.example` and `.dev.vars.example` with placeholders.
 - Never put a key in a duty, a prompt, a fixture, a benchmark record, a trace or an export.
-- Use only synthetic people, mailboxes, bank feeds, calendars and documents, and never move real money. Sunrise Bakery, Crescent Sweets and everyone in them are fictional, and a Domain Switch Fork's venture day must be too.
+- Use only synthetic people, mailboxes, bank feeds, calendars and documents, and never move real money. Sunrise Bakery, Crescent Sweets and everyone in them are fictional.
 - Keep sensitive traces and raw reference-product outputs outside your public fork; link to them from your records instead, and say who can open them.
 - Turn on **secret scanning** and **push protection** for your fork.
 - Before you commit `run.md` or `trace.png`, read every line: no key, token, connection string, signed URL, real email address or real name.
