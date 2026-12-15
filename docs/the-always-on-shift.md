@@ -48,7 +48,7 @@ That is the shift this bootcamp is about: **from a chat you prompt to a colleagu
 
 ## Why we call them AI Workers
 
-The main objective of this bootcamp and of [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) is to build apps like Duet and Dots. We call apps of this kind **AI Workers**. Their makers don't: on 15 December 2026, Anthropic's [product page](https://claude.com/product/claude-duet) called Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI's [announcement](https://openai.com/index/introducing-dots/) called dots "always-on agents". The word fits because of what they do, which both vendors describe:
+The main objective of this bootcamp and of [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) is to build **vertical AI Workers**: apps like Duet and Dots, each built for one industry's work. We call apps of this kind **AI Workers**. Their makers don't: on 15 December 2026, Anthropic's [product page](https://claude.com/product/claude-duet) called Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI's [announcement](https://openai.com/index/introducing-dots/) called dots "always-on agents". The word fits because of what they do, which both vendors describe:
 
 | What makes it a worker | What the vendors say | Where you build it |
 | --- | --- | --- |
@@ -70,7 +70,9 @@ Two limits keep the word honest. Neither is an independent employee:
 | **Who sees it** | Only you | A team, through its own identity | Each person's private inbox, behind the company's tenant wall |
 | **What it hands back** | Briefings, reminders and draft replies | Finished work: files, updated records, changes to review | Prepared options, drafts and one decision, with the figures behind it |
 
-This Academy builds the **worker** side, as a business's product sold to many companies, and keeps the assistant side where the owner meets it: the morning brief, the alert and the inbox. Many people use one of these apps both ways in a single day; that is a reason to keep a person's private assistant and a company's worker apart in your records, not to merge them.
+This Academy builds the **worker** side, as a vertical product sold to many companies in one industry, and keeps the assistant side where the owner meets it: the morning brief, the alert and the inbox. Many people use one of these apps both ways in a single day; that is a reason to keep a person's private assistant and a company's worker apart in your records, not to merge them.
+
+**Vertical, not horizontal.** Duet and Dots are **horizontal**: one general app that any professional points at their own work. You build a **vertical** AI Worker: one built for a single industry's job from the start, here bookkeeping for small shops. It knows that industry's records, deadlines, payment rules and approvers (the reference day), is checked against its answer key, and is sold to that industry's companies at a price per outcome. A general app can reach the same mailbox; it doesn't arrive knowing the payroll rule, the close or who signs a supplier payment. In [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) you build the next vertical worker, for another industry, from the same bricks.
 
 ## What you build, and what you don't
 

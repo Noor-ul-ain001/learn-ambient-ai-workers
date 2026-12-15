@@ -8,9 +8,9 @@
 
 *Part II of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), for its graduates. Short name: **Ambient AI Workers**.*
 
-## The goal: build an AI Worker like Claude Duet and OpenAI Dots
+## The goal: build a vertical AI Worker like Claude Duet and OpenAI Dots
 
-The main objective of this bootcamp, and of its sequel [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers), is to **build apps like Anthropic's [Claude Duet](https://claude.com/product/claude-duet) and OpenAI's [Dots](https://openai.com/index/introducing-dots/)**. We call apps of this kind **AI Workers**. Their makers use other words: Anthropic calls Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI calls dots "always-on agents". What makes them workers rather than chatbots is that they hold a job, and the worker you build does each part of it:
+The main objective of this bootcamp, and of its sequel [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers), is to build **vertical AI Workers**: apps like Anthropic's [Claude Duet](https://claude.com/product/claude-duet) and OpenAI's [Dots](https://openai.com/index/introducing-dots/), each built for one industry's work. We call apps of this kind **AI Workers**. Their makers use other words: Anthropic calls Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI calls dots "always-on agents". What makes them workers rather than chatbots is that they hold a job, and the worker you build does each part of it:
 
 - **A place of its own to work.** Each has its own computer and browser in the cloud, so the work goes on while your own devices are off. Yours gets its own browser and computer, started for a duty and stopped after it (steps 13 and 14).
 - **It acts first.** They watch the apps you connect, prepare a morning brief, spot follow-ups and draft work before you ask. Yours holds standing duties, wakes on schedules and events, and knows when to stay quiet (steps 5 to 7).
@@ -18,6 +18,8 @@ The main objective of this bootcamp, and of its sequel [Composable AI Workers](h
 - **An identity on the team.** OpenAI's specialist dots get, from the company, "its own identity, credentials, and access to the systems it needs". Yours gets its own principal, address, keys and spending limits in each company (step 10).
 - **It asks before what matters.** Both check with you before high-stakes actions such as sending a sensitive message or making a payment. Yours binds every approval to the exact revision the owner saw (step 11).
 - **It still needs a manager.** OpenAI's own page says "Dots can still make mistakes, so always review consequential work." Yours reports with evidence, and you measure how well it judges when to interrupt (steps 7 and 12).
+
+**Vertical, not horizontal.** Duet and Dots are horizontal: one general app for any professional's work, which you point at your own job. A vertical AI Worker is built for one industry's job from the start. Yours does bookkeeping for small shops: it knows that industry's records, deadlines, payment rules and who approves what, it is checked against that industry's answer key (the reference day), and it is sold to that industry's companies at a price per outcome. Your vertical knowledge is what a general app can't copy, and it is why a buyer picks your worker over a general one. In [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) you build the next vertical worker, for another industry, from the same bricks.
 
 **Personal assistant or AI Worker? Both.** The same app does either job, depending on what you connect it to and who it works for:
 
@@ -27,7 +29,7 @@ The main objective of this bootcamp, and of its sequel [Composable AI Workers](h
 | **Who sees it** | Only you | A team, through its own identity | Each person's private inbox, behind the company's tenant wall |
 | **What it hands back** | Briefings, reminders and draft replies | Finished work: files, updated records, changes to review | Prepared options, drafts and one decision, with the figures behind it |
 
-Anthropic sells Duet "for work"; OpenAI shows a dot both chasing a price match on a TV and, as a specialist dot, owning a department's work. This Academy builds the worker side, as a business's product sold to many companies, and keeps the assistant side where the owner meets it: the morning brief, the alert and the inbox. You don't copy either product. You build the same kind of app on an open stack, and use both as the bar ([why we call them AI Workers](docs/the-always-on-shift.md#why-we-call-them-ai-workers)).
+Anthropic sells Duet "for work"; OpenAI shows a dot both chasing a price match on a TV and, as a specialist dot, owning a department's work. This Academy builds the worker side, as a vertical product sold to many companies in one industry, and keeps the assistant side where the owner meets it: the morning brief, the alert and the inbox. You don't copy either product. You build the same kind of app on an open stack, and use both as the bar ([why we call them AI Workers](docs/the-always-on-shift.md#why-we-call-them-ai-workers)).
 
 ## The shift: AI that reaches out first
 
