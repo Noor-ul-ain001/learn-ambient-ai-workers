@@ -6,6 +6,8 @@ This is the bootcamp's decisive demonstration. First each customer gets a **prov
 
 > 🏁 **Meet or beat Duet and Dots:** With Duet or Dots, the vendor picks the model. Your worker switches providers at a checkpoint in the middle of a task, with no duty, permission or approval changed. It can also send zero bytes to a provider a customer bans.
 
+> 🎓 **In a class?** This step is part of **class 13 of 17**. Open the [class 13 workspace](../docs/classes/class-13.md) for the day's plan and the brief. In class: work items 1 and 2. At home: work items 3 to 6, the run evidence, the practice questions and `NOTES.md`. Record defence 3 at home, then submit milestone 3. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 ## Learn first
 
 - [Lab 39: Switch the provider, then choose one](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/keep-the-worker-change-the-model/lab/). Do it before this step: the same switch at a checkpoint and the zero-bytes run on Brightline's worker, with a kit test and an answer key. Here you do it again on Ledger Desk, from a brief.
@@ -117,7 +119,7 @@ the policy and key code, the `keys` and `switch` suites and reports, the outboun
 
 ## Practice questions
 
-> 📝 **Practice for PCSF-F.** Twelve scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer them on your own, without AI, in about two minutes each, then check them all against the answers at the end. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises.
+> 📝 **Practice for PCSF-F.** Twelve scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer each on your own first, in about two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 15` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step's lessons. In a class, practice questions are home work.
 
 **1.** The reference day runs on provider A until the 08:00 draft, then the worker restarts and continues on provider B. What passes the switch? *Choose one.*
 

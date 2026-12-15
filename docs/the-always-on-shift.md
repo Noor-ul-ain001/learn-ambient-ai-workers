@@ -1,8 +1,8 @@
 # The always-on shift: Claude Duet, OpenAI Dots and what you build
 
-Read this before step 1. It explains the industry trend this bootcamp answers, what the two market leaders' products do, and which of those things you will build for Ledger Desk, which you won't, and why.
+Read this before step 1. It explains the industry trend this bootcamp answers, what the two market leaders' products do, why we call apps like them **AI Workers** (the kind of app this bootcamp builds), and which of those things you will build for Ledger Desk, which you won't, and why.
 
-Every fact about a product on this page was read on the vendor's own page on **13 December 2026**. These products change every month: check the live pages before you rely on a fact, and record what you find, with the date, in your own `benchmarks/` records. A vendor's page is **documented** evidence, a reason to test; it is never a result ([evidence labels](benchmark-records.md#evidence-labels)).
+Every fact about a product on this page was read on the vendor's own page on **13 December 2026**, and the quotes in "Why we call them AI Workers" on **15 December 2026**. These products change every month: check the live pages before you rely on a fact, and record what you find, with the date, in your own `benchmarks/` records. A vendor's page is **documented** evidence, a reason to test; it is never a result ([evidence labels](benchmark-records.md#evidence-labels)).
 
 ## The trend: AI that reaches out first
 
@@ -45,6 +45,32 @@ That is the shift this bootcamp is about: **from a chat you prompt to a colleagu
 | **Where** | 150+ countries, not yet the EEA, the UK or Switzerland | "Eligible markets"; OpenAI's pages don't list them |
 
 **What reviewers say.** Two independent comparisons written in October 2026, while Duet was still on a US waitlist, reached the same conclusion: the products are very alike, and the choice mostly follows the subscription you already have, your country and the apps you use ([AssistantLabs](https://assistantlabs.io/academy/guide/claude-duet-vs-dots-vs-grok-bot); [Ankit Aglawe](https://ankitaglawe.com/guides/claude-duet-vs-openai-dots)). Those are their views, and some of their facts (the waitlist, prices they report) are already out of date. Use them to decide what to test, not as results.
+
+## Why we call them AI Workers
+
+The main objective of this bootcamp and of [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) is to build apps like Duet and Dots. We call apps of this kind **AI Workers**. Their makers don't: on 15 December 2026, Anthropic's [product page](https://claude.com/product/claude-duet) called Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI's [announcement](https://openai.com/index/introducing-dots/) called dots "always-on agents". The word fits because of what they do, which both vendors describe:
+
+| What makes it a worker | What the vendors say | Where you build it |
+| --- | --- | --- |
+| **A place of its own to work** | Duet "uses its own computer in the cloud"; each dot has its own cloud computer and browser, which you can open at any time | Its own browser and computer, on demand (steps 13 and 14) |
+| **It acts first** | Duet "comes to you first, picks up tasks before you ask"; a dot looks for ways to help in the background, using read-only tools | Standing duties, triggers, discovery and the judgement of when to interrupt (steps 5 to 7) |
+| **A responsibility, not a prompt** | A dot "can work towards your goals 24/7"; with Duet you "tell Claude once what it can do without asking" | Duties as data, each with an owner, a scope and a stop condition (steps 1 and 5) |
+| **An identity on the team** | OpenAI's specialist dots "take on dedicated responsibilities within your organization", and "your company sets up each dot with its own identity, credentials, and access to the systems it needs"; you can message dots in Slack and Teams | Its own principal, address, keys and spending limits per company (step 10) |
+
+Two limits keep the word honest. Neither is an independent employee:
+
+- **They ask before what matters.** Duet "is designed to check with you before actions like sending a sensitive message or making a payment"; dots follow built-in and Custom Rules, keep sensitive tasks such as changing a password with you, and pass risky actions through auto-review. Your worker binds every approval to the exact revision the owner saw (step 11).
+- **They still need a manager.** OpenAI's page says: "Dots can still make mistakes, so always review consequential work." Your worker reports with evidence, and you measure how well it judges when to interrupt (steps 7 and 12) before it is trusted with more.
+
+**Personal assistant or AI Worker? Both.** The same app does either job, depending on what you connect it to and who it works for. OpenAI's own examples run from a dot checking a store's price-match policy when a TV you bought goes on sale, or flagging an apartment listing that fits your budget, to specialist dots owning a department's work; Anthropic sells Duet "for work".
+
+| | As a personal assistant | As an AI Worker | Your Ledger Desk worker |
+| --- | --- | --- | --- |
+| **Works for** | You: your time, messages and schedule | A role in a company: a workflow it owns | Sunrise Bakery's books, for its owner Nadia |
+| **Who sees it** | Only you | A team, through its own identity | Each person's private inbox, behind the company's tenant wall |
+| **What it hands back** | Briefings, reminders and draft replies | Finished work: files, updated records, changes to review | Prepared options, drafts and one decision, with the figures behind it |
+
+This Academy builds the **worker** side, as a business's product sold to many companies, and keeps the assistant side where the owner meets it: the morning brief, the alert and the inbox. Many people use one of these apps both ways in a single day; that is a reason to keep a person's private assistant and a company's worker apart in your records, not to merge them.
 
 ## What you build, and what you don't
 

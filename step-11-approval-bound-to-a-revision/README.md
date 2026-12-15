@@ -6,6 +6,8 @@ Until now the worker only prepared. In this step it may **act**, once, in a sand
 
 > 🏁 **Meet or beat Duet and Dots:** Both products ask before important actions. Yours binds each approval to the exact revision the person saw, and checks policy again at the moment of action. An enterprise can add its own checks here, which a vendor's design does not allow.
 
+> 🎓 **In a class?** This step is part of **class 9 of 17**, with step 10. Open the [class 9 workspace](../docs/classes/class-09.md) for the day's plan and the brief. In class: work items 1 to 3 (second meeting). At home: work items 4 and 5, the run evidence, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 ## Learn first
 
 - [38.7 One inbox, and an approval bound to a revision](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/ambient-ai-workers/one-inbox-and-an-approval/). One inbox per person, and approvals that go stale when the facts change.
@@ -115,7 +117,7 @@ Yours: which actions, if any, an owner may grant standing permission for (a remi
 
 ## Practice questions
 
-> 📝 **Practice for PCSF-F.** Fourteen scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer them on your own, without AI, in about two minutes each, then check them all against the answers at the end. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises.
+> 📝 **Practice for PCSF-F.** Fourteen scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer each on your own first, in about two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 11` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step's lessons. In a class, practice questions are home work.
 
 **1.** Nadia approves revision 2, "ask to pay Mon 8 Mar". Before the message is sent, a new bank row arrives and makes revision 3. What happens? *Choose one.*
 

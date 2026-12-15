@@ -4,6 +4,8 @@ This bootcamp makes Ledger Desk's worker ambient, on the platform you built in t
 
 > 🚀 **For your venture:** for Ledger Desk, a shop owner like Nadia at Sunrise Bakery has heard that a big AI lab now sells a proactive assistant inside a plan she may already pay for. Before she lets Ledger Desk watch her bills and bank balance on its own, she wants to know what you can already build, and whether you will compare it with that product honestly.
 
+> 🎓 **In a class?** This step is part of **class 1 of 17**, with step 1. Open the [class 1 workspace](../docs/classes/class-01.md) for the day's plan and the brief. In class: instructions 1 to 4. At home: instructions 5 and 6 and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 ## How it works
 
 1. **Set up.** Fork and clone this repo and open it in the Code tab of Claude Desktop ([Build it with Claude](#build-it-with-claude), instructions 1 and 2).
@@ -92,6 +94,14 @@ Your fork, cloned and open in the Code tab of Claude Desktop (or Codex or OpenCo
 Read AGENTS.md and docs/ambient-worker.md. In two short paragraphs, tell me what this bootcamp will ask of my platform and my worker, and which of the five readiness checks in step-00-readiness-check/README.md you can help me test from my files. Don't change any file.
 ```
 
+Your fork also brings the bootcamp's two skills, in `.claude/skills/` for Claude Code and `.agents/skills/` for Codex: the [work-checker](../docs/work-checker.md), which checks a step before you commit it, and [practice-questions](../docs/practice-questions.md), which asks you a step's questions one at a time and runs the mocks as timed sittings. Check both work, in the same session:
+
+```text
+Run the work-checker skill's self-test and the practice-questions skill's self-test, and tell me how many tests each passed. Then use the work-checker skill to check step-00-readiness-check, without --run. Don't change any file.
+```
+
+(In the chat tab, upload `skills/work-checker-skill.zip` and `skills/practice-questions-skill.zip` in **Settings → Capabilities** instead.)
+
 **3. Map the market before you build.** Read [The always-on shift](../docs/the-always-on-shift.md) yourself first. Then:
 
 ```text
@@ -128,6 +138,7 @@ Check two of the facts yourself against the live pages before you keep them.
 - [ ] A first provider catalog, every fact labelled documented, with links and dates
 - [ ] One paragraph in your own words: which Ledger Desk customers would most value a worker that watches their bills unasked, and why (from your Academy discovery notes)
 - [ ] **Reflection** ([how](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect)): what you learned, what was hard and how you got past it, what you will learn next on your own
+- [ ] The two bootcamp skills pass their self-tests in your session (work-checker and practice-questions)
 - [ ] Tagged `step-00-done` and pushed
 
 ## References

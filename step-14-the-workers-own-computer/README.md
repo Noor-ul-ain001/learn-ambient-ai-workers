@@ -6,6 +6,8 @@ Some work needs more than tools and a browser: parse a bank's CSV export, turn a
 
 > 🏁 **Meet or beat Duet and Dots:** Both products keep a cloud computer ready. Yours starts a sandbox per company for one run, with no internet and no keys, and stops it after. You meet them on real work with files, and beat them on cost and control.
 
+> 🎓 **In a class?** This step is part of **class 12 of 17**. Open the [class 12 workspace](../docs/classes/class-12.md) for the day's plan and the brief. In class: work items 1 to 4. At home: work items 5 to 8, the run evidence, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 > ⚠️ **Maturity and cost.** Cloudflare Containers need the Workers Paid plan, and parts of the Sandbox SDK (snapshots among them) were in public beta when we checked on 13 December 2026; pin what you use in [Sources and versions](../docs/sources-and-versions.md). Keep the image small, the idle limit short, and the account spending-limited (Step 00).
 
 ## Learn first
@@ -139,7 +141,7 @@ Yours: whether the model may write and run free-form code at all, only fixed scr
 
 ## Practice questions
 
-> 📝 **Practice for PCSF-F.** Twelve scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer them on your own, without AI, in about two minutes each, then check them all against the answers at the end. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises.
+> 📝 **Practice for PCSF-F.** Twelve scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer each on your own first, in about two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 14` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step's lessons. In a class, practice questions are home work.
 
 **1.** What does "logically persistent, physically on demand" mean for the worker's computer? *Choose one.*
 

@@ -64,7 +64,7 @@ When a step is finished and its evidence committed, tag it in GitHub Desktop: in
 
 ## 8. Submit your work
 
-You submit **once**, through the form (or twice, if you submit at step 9 for the first [named milestone](#named-milestones)).
+On your own, you submit **once**, through the form (or twice, if you submit at step 9 for the first [named milestone](#named-milestones)). **In a class** ([semester edition](docs/semester-edition.md#submitting-in-a-class)), you submit after each milestone, after classes 3, 8, 13 and 17 (steps 4, 9, 15 and 19), by sending the same form again with your latest step; the grader grades the steps since your last submission. `step-NN-done` tags and grading are the same for everyone.
 
 **📝 Submission form:** the link will be added here before the first cohort starts.
 
@@ -77,6 +77,8 @@ You submit **once**, through the form (or twice, if you submit at step 9 for the
 - from step 15, the outbound request log for the prohibited-provider run; from step 16, the league table and the promote or restore decision; from step 17, the matched comparison; from step 18, the workload model and the chosen price; from step 19, the classmate's reproduction record, the release review and the pilot protocol;
 - `PROMPTS.md`: the prompts you wrote from the step's brief, in order, with a line on each one you rewrote and why;
 - the step's `NOTES.md`, with its URLs and resource names at the top and, for a milestone step, the link to its defence video.
+
+**Check each step before you commit it** with the bootcamp's [work-checker skill](docs/work-checker.md): it finds missing evidence, model calls outside `src/models/`, secrets and other rule breaks, and runs the tests and evals from recorded answers. Its report helps; it doesn't grade.
 
 **The form asks for:** your name and contact details, where you study and your student ID; your fork's URL; your Academy fork with Ledger Desk (or your Part II fork, with your Labs 33 and 34 work); the last step you completed; and the link to your latest project defence video.
 

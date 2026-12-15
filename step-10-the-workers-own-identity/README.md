@@ -6,6 +6,8 @@ Until now your worker has acted under borrowed names: alerts went out over chann
 
 > 🏁 **Meet or beat Duet and Dots:** Duet and Dots act inside the user's own account. Your worker acts as itself, with its own address, its own keys in a vault and spending limits per company. An enterprise can see, limit and switch off everything it does.
 
+> 🎓 **In a class?** This step is part of **class 9 of 17**, with step 11. Open the [class 9 workspace](../docs/classes/class-09.md) for the day's plan and the brief. In class: work items 1 to 4 (first meeting). At home: work items 5 to 9, the run evidence, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 > 🔎 **Duet and Dots.** Panaversity's comparison of the two products' documentation (13 December 2026) found a dedicated email address for each dot rolling out by plan, separate worker identities only in OpenAI's enterprise pilots, separate credential entry in both, and no customer-set money limit per task in either. Read the [Duet guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and the [Dots guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) as their makers' descriptions, not as tests. [The always-on shift](../docs/the-always-on-shift.md) has the full comparison.
 
 ## Learn first
@@ -131,7 +133,7 @@ Yours: the worker's name and address at each company (one address per company, o
 
 ## Practice questions
 
-> 📝 **Practice for PCSF-F.** Twelve scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer them on your own, without AI, in about two minutes each, then check them all against the answers at the end. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises.
+> 📝 **Practice for PCSF-F.** Twelve scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer each on your own first, in about two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 10` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step's lessons. In a class, practice questions are home work.
 
 **1.** Asif at Metro Flour replies to an alert and asks whether he is writing to Nadia or to software. How should the worker's emails be set up? *Choose one.*
 

@@ -6,6 +6,8 @@ Now the whole day runs as one. In this step you replay Sunrise Bakery's Wednesda
 
 > 🏁 **Meet or beat Duet and Dots:** This is your first full meet-or-beat run: the same day, a restart in the middle, nothing lost and nothing sent twice. How the vendors handle a restart is not published. Yours is tested, and anyone can rerun the test.
 
+> 🎓 **In a class?** This step is part of **class 8 of 17**. Open the [class 8 workspace](../docs/classes/class-08.md) for the day's plan and the brief. In class: work items 1 and 2. At home: work items 3 to 6, the run evidence, the practice questions and `NOTES.md`. Record defence 2 at home, then submit milestone 2. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 ## Learn first
 
 - [Lab 38: Run the reference day](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/ambient-ai-workers/lab/). The same day end to end with a restart in the middle, in the book.
@@ -115,7 +117,7 @@ Yours: which kinds of correction the worker may keep (about suppliers? about tim
 
 ## Practice questions
 
-> 📝 **Practice for PCSF-F.** Thirteen scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer them on your own, without AI, in about two minutes each, then check them all against the answers at the end. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises.
+> 📝 **Practice for PCSF-F.** Thirteen scenario questions on what this step builds, in the style of the PCSF-F exam (Panaversity Certified Startup Founders Fundamentals), whose Domain 9, *Ambient Workers and Model Independence*, this bootcamp prepares you for. Answer each on your own first, in about two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this bootcamp and won't appear on the exam or in the mocks, and they aren't graded or part of the submission checklist. Note your score in `NOTES.md`, and for every miss read the lesson the answer names. Each answer names the PCSF-F domain and objective it practises. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 9` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step's lessons. In a class, practice questions are home work.
 
 **1.** Nadia says: "Never suggest paying Metro Flour late; find the money elsewhere." What does the worker do first? *Choose one.*
 
