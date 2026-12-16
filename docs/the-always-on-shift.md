@@ -48,7 +48,7 @@ That is the shift this bootcamp is about: **from a chat you prompt to a colleagu
 
 ## Why we call them AI Workers
 
-The main objective of this bootcamp and of [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) is to build **vertical AI Workers**: apps like Duet and Dots, each built for one industry's work. We call apps of this kind **AI Workers**. Their makers don't: on 15 December 2026, Anthropic's [product page](https://claude.com/product/claude-duet) called Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI's [announcement](https://openai.com/index/introducing-dots/) called dots "always-on agents". The word fits because of what they do, which both vendors describe:
+The main objective of this bootcamp and of [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers) is to build **vertical AI Workers**: apps like Duet and Dots, each built for one industry's work. We call apps of this kind **AI Workers**. Their makers don't: on 15 December 2026, Anthropic's [product page](https://claude.com/product/claude-duet) called Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI's [announcement](https://openai.com/index/introducing-dots/) called dots "always-on agents". Our full name takes from both: **Proactive, Always-on, and Ambient Vertical AI Workers** ("proactive" is Anthropic's word, "always-on" OpenAI's, "ambient" ours), and because Duet works "like a chief of staff would", you can also call them **Digital Chiefs of Staff**. The word fits because of what they do, which both vendors describe:
 
 | What makes it a worker | What the vendors say | Where you build it |
 | --- | --- | --- |

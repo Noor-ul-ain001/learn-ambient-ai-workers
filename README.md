@@ -8,9 +8,12 @@
 
 *Part II of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), for its graduates. Short name: **Ambient AI Workers**.*
 
+> [!IMPORTANT]
+> **The world's two biggest AI labs have changed what software is.** OpenAI launched [Dots](https://openai.com/index/introducing-dots/). Anthropic launched [Claude Duet](https://claude.com/product/claude-duet). Neither waits for you to type a prompt. They watch your work, notice what needs doing, prepare it in the background on their own computer, and ask you only before what matters. **In this bootcamp you build one of your own:** a Proactive, Always-on, and Ambient Vertical AI Worker.
+
 ## The goal: build a vertical AI Worker like Claude Duet and OpenAI Dots
 
-The main objective of this bootcamp, and of its sequel [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers), is to build **vertical AI Workers**: apps like Anthropic's [Claude Duet](https://claude.com/product/claude-duet) and OpenAI's [Dots](https://openai.com/index/introducing-dots/), each built for one industry's work. We call apps of this kind **AI Workers**. Their makers use other words: Anthropic calls Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI calls dots "always-on agents". What makes them workers rather than chatbots is that they hold a job, and the worker you build does each part of it:
+The main objective of this bootcamp, and of its sequel [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers), is to build **vertical AI Workers**: apps like Anthropic's [Claude Duet](https://claude.com/product/claude-duet) and OpenAI's [Dots](https://openai.com/index/introducing-dots/), each built for one industry's work. We call apps of this kind **AI Workers**. Their makers use other words: Anthropic calls Duet "a proactive AI agent for work" that works "like a chief of staff would", and OpenAI calls dots "always-on agents". Our full name for them takes from both: **Proactive, Always-on, and Ambient Vertical AI Workers**, which you can also call **Digital Chiefs of Staff**. What makes them workers rather than chatbots is that they hold a job, and the worker you build does each part of it:
 
 - **A place of its own to work.** Each has its own computer and browser in the cloud, so the work goes on while your own devices are off. Yours gets its own browser and computer, started for a duty and stopped after it (steps 13 and 14).
 - **It acts first.** They watch the apps you connect, prepare a morning brief, spot follow-ups and draft work before you ask. Yours holds standing duties, wakes on schedules and events, and knows when to stay quiet (steps 5 to 7).

@@ -72,7 +72,10 @@ Where you are in the bootcamp. Each class's [workspace](classes/README.md) says 
 
 ## What this class aims for
 
-In the Academy you built Ledger Desk's AI Worker: it does good work when someone asks. Clients now expect more. Two of the biggest labs sell always-on agents (Claude Duet and OpenAI's Dots), so every Ledger Desk customer will compare your worker with them. This class teaches you to make the worker **ambient**: it keeps standing duties, wakes on schedules and events, speaks only when something matters, acts under its own name with its own browser and computer, and asks before anything that moves money or speaks for the owner. And it teaches you to keep the worker while you **change the model**: every model call behind one port, a second provider, a live switch, a league that promotes a model only on evidence, and a price on the workload. You prove it on one shared day, Sunrise Bakery's Wednesday 3 March 2027, with an answer key you write by hand before any run.
+> [!IMPORTANT]
+> **The world's two biggest AI labs have changed what software is.** OpenAI launched [Dots](https://openai.com/index/introducing-dots/). Anthropic launched [Claude Duet](https://claude.com/product/claude-duet). Neither waits for you to type a prompt. They watch your work, notice what needs doing, prepare it in the background on their own computer, and ask you only before what matters. **In this bootcamp you build one of your own:** a Proactive, Always-on, and Ambient Vertical AI Worker.
+
+In the Academy you built Ledger Desk's AI Worker: it does good work when someone asks. Clients now expect more: every Ledger Desk customer will compare your worker with Duet and Dots. We call the kind of worker you build a **Proactive, Always-on, and Ambient Vertical AI Worker**, or a **Digital Chief of Staff**. This class teaches you to make the worker **ambient**: it keeps standing duties, wakes on schedules and events, speaks only when something matters, acts under its own name with its own browser and computer, and asks before anything that moves money or speaks for the owner. And it teaches you to keep the worker while you **change the model**: every model call behind one port, a second provider, a live switch, a league that promotes a model only on evidence, and a price on the workload. You prove it on one shared day, Sunrise Bakery's Wednesday 3 March 2027, with an answer key you write by hand before any run.
 
 The class teaches three things at once:
 
@@ -657,6 +660,7 @@ Every word from the classes' **New words** lists, A to Z, with the class that in
 | Word | What it means | Class |
 | --- | --- | --- |
 | **activity record** | One line per consequential action: the worker, for whom, under which duty, on which revision, on whose approval, at what cost. | [9](classes/class-09.md) |
+| **AI Worker** | An app that holds a job rather than answering a question, like Claude Duet and OpenAI Dots. In full, a Proactive, Always-on, and Ambient Vertical AI Worker; also called a Digital Chief of Staff. | [1](classes/class-01.md) |
 | **alert precision** | Of the alerts sent, the share that were about material events. | [6](classes/class-06.md) |
 | **alert recall** | Of the material events, the share alerted early enough to act. | [6](classes/class-06.md) |
 | **allowance** | A customer's monthly budget of ambient work, enforced by code. | [16](classes/class-16.md) |
